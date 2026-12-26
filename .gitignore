@@ -1,0 +1,12 @@
+# Keep only the materials intended for submission.
+*
+!*/
+!/.gitignore
+!/README.md
+!/er.svg
+!/demo.py
+!/defense.pdf
+!/migrations/
+!/migrations/**
+!/team/
+!/team/**
